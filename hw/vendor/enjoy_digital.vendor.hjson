@@ -1,0 +1,12 @@
+{
+  litepcie: {
+    upstream: {
+      url: "https://github.com/enjoy-digital/litepcie.git"
+      rev: "2d7377ad52eac5a0f17871f23d98e08a7cad3faf"
+    }
+
+    exclude_from_upstream: [
+      ".github",
+   ]
+  },
+}
